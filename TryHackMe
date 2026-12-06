@@ -1,0 +1,18 @@
+Room: Offensive Security Intro
+Date Completed: 12/4/26
+Difficulty: Easy
+Learning Path: Pre Security
+Room Link: https://tryhackme.com/room/offensivesecurityintrokKx12
+Objective: Hack your first website (legally in a safe environment) and experience an ethical hacker's job.
+Key Concepts Learned:
+     - Thinking like an attacker to find weaknesses before real hackers do.
+     - Learning how to use the terminal to find hidden pages using DirBuster.
+     - Ethical hackers use pentesting in a safe and legal enviornment. 
+     - Discovering information about a target.
+Tool:
+     - Gobuster: A command-line tool used to discover hidden webside directories and resources.
+Real World Application: 
+Penatration testers use these techniques to identify security weaknesses before malicious hackers can exploit them. 
+
+Personal Reflection:
+This room introduced me to the midset of an ethical hacker and how offensive security can help organization improves their defenses. 
